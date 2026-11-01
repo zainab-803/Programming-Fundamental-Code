@@ -1,0 +1,14 @@
+E:\UET\Semester 2\OOP LMS Project\OOP LMS Project\obj\Debug\OOP LMS Project.csproj.AssemblyReference.cache
+E:\UET\Semester 2\OOP LMS Project\OOP LMS Project\obj\Debug\OOP LMS Project.csproj.CoreCompileInputs.cache
+E:\UET\Semester 2\OOP LMS Project\OOP LMS Project\bin\Debug\OOP LMS Project.exe.config
+E:\UET\Semester 2\OOP LMS Project\OOP LMS Project\bin\Debug\OOP LMS Project.exe
+E:\UET\Semester 2\OOP LMS Project\OOP LMS Project\bin\Debug\OOP LMS Project.pdb
+E:\UET\Semester 2\OOP LMS Project\OOP LMS Project\obj\Debug\OOP LMS Project.exe
+E:\UET\Semester 2\OOP LMS Project\OOP LMS Project\obj\Debug\OOP LMS Project.pdb
+E:\UET\Semester 2\OOP Project\OOP LMS Project\OOP LMS Project\bin\Debug\OOP LMS Project.exe.config
+E:\UET\Semester 2\OOP Project\OOP LMS Project\OOP LMS Project\bin\Debug\OOP LMS Project.exe
+E:\UET\Semester 2\OOP Project\OOP LMS Project\OOP LMS Project\bin\Debug\OOP LMS Project.pdb
+E:\UET\Semester 2\OOP Project\OOP LMS Project\OOP LMS Project\obj\Debug\OOP LMS Project.csproj.AssemblyReference.cache
+E:\UET\Semester 2\OOP Project\OOP LMS Project\OOP LMS Project\obj\Debug\OOP LMS Project.csproj.CoreCompileInputs.cache
+E:\UET\Semester 2\OOP Project\OOP LMS Project\OOP LMS Project\obj\Debug\OOP LMS Project.exe
+E:\UET\Semester 2\OOP Project\OOP LMS Project\OOP LMS Project\obj\Debug\OOP LMS Project.pdb

@@ -1,0 +1,10 @@
+Programming|5
+Database|3
+Networking|2
+Mathematics|6
+Applied Statistics|6
+Data Logic Design|8
+Computer Science|7
+Calculus II|8
+Data Structure|10
+Object Oriented Programming|10
