@@ -1,0 +1,7 @@
+Date: 08/12/2026 9:36:51 pm
+Error: Input string was not in a correct format.
+Details:    at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.Int32.Parse(String s)
+   at Desktop_LMS.BookForm.button2_Click(Object sender, EventArgs e) in E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\BookForm.cs:line 37
+-----------------------------

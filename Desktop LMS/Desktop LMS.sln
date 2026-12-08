@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.37627.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Desktop LMS", "Desktop LMS\Desktop LMS.csproj", "{A22F2EAD-4350-491D-84E7-B9D5F6368A9F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A22F2EAD-4350-491D-84E7-B9D5F6368A9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A22F2EAD-4350-491D-84E7-B9D5F6368A9F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A22F2EAD-4350-491D-84E7-B9D5F6368A9F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A22F2EAD-4350-491D-84E7-B9D5F6368A9F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1704B8C-F908-4435-8F52-167B469DB036}
+	EndGlobalSection
+EndGlobal

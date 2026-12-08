@@ -1,0 +1,14 @@
+E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\bin\Debug\Desktop LMS.exe.config
+E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\bin\Debug\Desktop LMS.exe
+E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\bin\Debug\Desktop LMS.pdb
+E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\obj\Debug\Desktop LMS.csproj.AssemblyReference.cache
+E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\obj\Debug\Desktop_LMS.Properties.Resources.resources
+E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\obj\Debug\Desktop LMS.csproj.GenerateResource.cache
+E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\obj\Debug\Desktop LMS.csproj.CoreCompileInputs.cache
+E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\obj\Debug\Desktop LMS.exe
+E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\obj\Debug\Desktop LMS.pdb
+E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\obj\Debug\Desktop_LMS.Form1.resources
+E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\obj\Debug\Desktop_LMS.BookForm.resources
+E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\obj\Debug\Desktop_LMS.StudentForm.resources
+E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\obj\Debug\Desktop_LMS.IsssueReturnForm.resources
+E:\UET\Semester 2\Desktop application\Desktop LMS\Desktop LMS\obj\Debug\Desktop_LMS.ActivtyHistoryForm.resources
